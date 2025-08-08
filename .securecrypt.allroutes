@@ -1,0 +1,19 @@
+route 1:
+    gotake("engines/skycrypt.py")
+
+route 2:
+    func {
+        print("Custom route action here.")
+    }
+
+route 3:
+    randikle()
+
+route 4:
+    load(bcrypt) 
+    /*
+    Example: load an existing bcrypt config and use it for encryption
+    */
+
+route 5:
+    gitpull("https://github.com/example/repo.git")
